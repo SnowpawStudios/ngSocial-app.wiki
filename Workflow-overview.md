@@ -1,4 +1,4 @@
-WORKFLOW
+#WORKFLOW
 Create new project (dotnet new xxx) or via visual studio tools
 Install EF packages (see Entity Framework) - 
 Create Model folder
